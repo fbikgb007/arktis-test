@@ -20,9 +20,13 @@ jobs:
         run: xcodegen generate
       - name: Build (unsigned)
         run: |
+          set -o pipefail
           xcodebuild -project ArktisTest.xcodeproj -scheme ArktisTest \
             -configuration Release -sdk iphoneos \
-            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build.log
+      - name: Show errors
+        if: failure()
+        run: grep -E "error:|warning:" build.log | head -50
       - name: Package IPA
         run: |
           mkdir -p Payload
