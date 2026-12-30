@@ -17,6 +17,14 @@ targets:
         embed: true
       - framework: Frameworks/JLLogHelper.xcframework
         embed: true
+      - framework: Frameworks/JL_OTALib.xcframework
+        embed: true
+      - framework: Frameworks/JLBmpConvertKit.xcframework
+        embed: true
+      - framework: Frameworks/JLDialUnit.xcframework
+        embed: true
+      - framework: Frameworks/JLPackageResKit.xcframework
+        embed: true
     info:
       path: Info.plist
       properties:
