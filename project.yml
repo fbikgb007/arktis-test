@@ -1,0 +1,33 @@
+name: ArktisTest
+options:
+  bundleIdPrefix: com.shin
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  ArktisTest:
+    type: application
+    platform: iOS
+    sources: [App]
+    dependencies:
+      - framework: Frameworks/JL_BLEKit.xcframework
+        embed: true
+      - framework: Frameworks/JL_HashPair.xcframework
+        embed: true
+      - framework: Frameworks/JL_AdvParse.xcframework
+        embed: true
+      - framework: Frameworks/JLLogHelper.xcframework
+        embed: true
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: ArktisTest
+        UILaunchStoryboardName: ""
+        NSBluetoothAlwaysUsageDescription: 連接 Arktis Pro 耳機進行模式切換測試
+        NSBluetoothPeripheralUsageDescription: 連接 Arktis Pro 耳機進行模式切換測試
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shin.arktis-test
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGNING_ALLOWED: "NO"
