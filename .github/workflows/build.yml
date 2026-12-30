@@ -12,8 +12,7 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/Jieli-Tech/iOS-JL_Bluetooth.git /tmp/jl
           mkdir -p Frameworks
-          cp -R /tmp/jl/libs/JL_BLEKit.xcframework /tmp/jl/libs/JL_HashPair.xcframework \
-                /tmp/jl/libs/JL_AdvParse.xcframework /tmp/jl/libs/JLLogHelper.xcframework Frameworks/
+          cp -R /tmp/jl/libs/*.xcframework Frameworks/
       - name: Install XcodeGen
         run: brew install xcodegen
       - name: Generate project
