@@ -7,7 +7,7 @@ targets:
   ArktisTest:
     type: application
     platform: iOS
-    sources: [App]
+    sources: [ArktisTestApp.swift]
     dependencies:
       - framework: Frameworks/JL_BLEKit.xcframework
         embed: true
@@ -18,7 +18,7 @@ targets:
       - framework: Frameworks/JLLogHelper.xcframework
         embed: true
     info:
-      path: App/Info.plist
+      path: Info.plist
       properties:
         CFBundleDisplayName: ArktisTest
         UILaunchStoryboardName: ""
