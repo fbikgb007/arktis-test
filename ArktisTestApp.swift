@@ -19,7 +19,7 @@ final class BLEManager: ObservableObject {
         ble.authEnable = true
         ble.authKey = nil          // 預設 key；鑑權測試的關鍵就是這裡
         ble.filterKey = nil
-        ble.BLE_FILTER_ENABLE = false
+        ble.ble_FILTER_ENABLE = false
         NotificationCenter.default.addObserver(
             forName: NSNotification.Name(kJL_BLE_M_FOUND), object: nil, queue: .main
         ) { [weak self] _ in
